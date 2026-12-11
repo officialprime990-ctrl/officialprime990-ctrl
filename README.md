@@ -7,10 +7,10 @@ I'm **Official Prime** (Onyekachi Emmanuel), also known as Commander Prime — a
 My work is AI-assisted and human-written: AI tools generate images, video and voices; the ideas, scripts, research and editing are mine. True-history stories list their sources.
 
 ### Website
-- WarPrime: https://warprime-creator-profile.vercel.app/
-- About: https://warprime-creator-profile.vercel.app/about
-- Story Forge (free AI story + storyboard tool): https://warprime-creator-profile.vercel.app/forge
-- Chat with Commander Prime (war history): https://warprime-creator-profile.vercel.app/chat
+- WarPrime: https://warprimeai.vercel.app/
+- About: https://warprimeai.vercel.app/about
+- Story Forge (free AI story + storyboard tool): https://warprimeai.vercel.app/forge
+- Chat with Commander Prime (war history): https://warprimeai.vercel.app/chat
 
 ### Find me
 - X: https://x.com/warprimeai
